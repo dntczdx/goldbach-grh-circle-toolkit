@@ -1,6 +1,6 @@
 # `L-goldbach-red2-semiprime-tail-budget-two-thirds`：半素数补数的 2/3 预算（数值为真，Liouville 归约已编译，余 5/8 分布水平加 λ 扭曲等分布）
 
-> 平台：`www.goldbach.tech`。2026-12-10 快照：360 pt。
+> 平台：`www.goldbach.tech`（2026-12-10 快照）。
 > 状态：本账号 `dntczdx` 于 2026-12-10 领取，**未提交**，截至本记录仍持有领取。公开讨论见 goldbach-proofs Discussions [#9558](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9558)。
 > 声明：分析与 Lean 由 **Claude Fable 5.1 / Claude Code** 生成。Lean 在 `goldbach-proofs/lean` 锁定工具链（Lean 4.36.0、Mathlib `fc4f59e5`）下编译通过，只用标准三公理。人工复核范围：逐条核对了归约定理的类型与冻结命题的对应关系，复跑了审计脚本；未逐行读证明。
 
